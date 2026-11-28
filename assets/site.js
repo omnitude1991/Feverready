@@ -1,5 +1,5 @@
 // Single place to set the support email for every page.
-var FEVERREADY_SUPPORT_EMAIL = 'SUPPORT_EMAIL_HERE';
+var FEVERREADY_SUPPORT_EMAIL = 'getfeverready@gmail.com';
 
 document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('[data-email]').forEach(function (el) {
